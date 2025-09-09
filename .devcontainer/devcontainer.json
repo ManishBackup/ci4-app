@@ -1,8 +1,9 @@
 {
-  "name": "PHP CI4 Dev",
+  "name": "CI4 Dev",
   "image": "mcr.microsoft.com/devcontainers/php:8.2-bullseye",
   "features": {
-    "ghcr.io/devcontainers/features/composer:1": {}
+    "ghcr.io/devcontainers/features/composer:1": {},
+    "ghcr.io/devcontainers/features/mysql:1": {}
   },
   "postCreateCommand": "composer install"
 }
